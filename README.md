@@ -26,8 +26,9 @@ I enjoy a mental puzzle and have a drive to understand how things work, from a c
 
 ### Formal methods and languages
 
-- [**tapaal-gui**](https://github.com/HGinnerup/tapaal-gui): my MSc thesis work (2024, team of two) inside the TAPAAL model checker.
-  It translates Coloured Petri Nets into lifted, numerical planning problems in PDDL, callable from the command line.
+- [**MSc thesis: Coloured Petri Nets to PDDL planning, built into TAPAAL**](https://github.com/HGinnerup/tapaal-gui) (2024, team of two).
+  A general translation from Coloured Petri Nets to lifted, numerical planning problems in PDDL, implemented inside TAPAAL, an existing Java model checker with a large codebase, and callable from the command line.
+  I defined the formalism and the translation and wrote all of the implementation; the repository keeps TAPAAL's name, `tapaal-gui`.
   Java, Gradle.
 - [**UCEL**](https://github.com/HGinnerup/UCEL): an object-oriented language built into the model checker UPPAAL (2022, group project of six).
   I was the main contributor to the plugin that edits the language inside UPPAAL without access to its source, and took part in the language design and the compiler.
