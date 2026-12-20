@@ -1,6 +1,6 @@
 # Henrik Ginnerup
 
-Software developer in Aalborg, Denmark, with an MSc in Computer Science from Aalborg University, specialised in Modelling and Verification.
+Software developer in Aalborg, Denmark, with about 16 years of programming and an MSc in Computer Science from Aalborg University, specialised in Modelling and Verification.
 Before university I trained as a web-integrator with a focus on ASP.NET MVC, and before that I taught myself to program by writing Lua scripts for Garry's Mod, which I sold on commission.
 Today I build WordPress sites and plugins for clients through Podi, among them a PHP plugin with PHPUnit tests that sends event emails and invitations and handles replies over IMAP.
 
@@ -44,6 +44,19 @@ I enjoy a mental puzzle and have a drive to understand how things work, from a c
   To keep GIFs at a natural frame rate, each update sends only the pixels that changed.
 - [**LaptopCoolingBox**](https://github.com/HGinnerup/LaptopCoolingBox): an Arduino Nano laptop stand that drives fans by PWM, measures their RPM with interrupts, shows the speed on an LED strip, and reads six debounced buttons that set brightness, light mode, fan speed and the height of a sit-stand desk.
 - [**RpiCec**](https://github.com/HGinnerup/RpiCec): a Python script that lets a Raspberry Pi react to the TV remote over HDMI-CEC.
+
+### WordPress for clients, through Podi
+
+I am the only developer on this work: I design each site and plugin, Claude Code writes much of the code under my direction, and I review and test what it writes.
+That way one developer delivers the sites, their plugins and their integrations, with the design, the review and the tests kept in my hands.
+
+- **Event email plugin** for three business networks in North Jutland: an administrator picks recipients by group and by event response, and the plugin sends emails and calendar invitations and reads the replies back over IMAP.
+  One plugin source runs on all three sites, with an adapter for each, since each site stores events and members differently.
+  PHP 8.1, PSR-4, PHPUnit.
+- **Sites kept as code**: each site's post types, fields and page-builder layouts live in a custom plugin, with the field schema in PHP as the single source, started from a shared starter.
+  Editors build pages from flexible sections in wp-admin without touching the page builder.
+- **Club-system integration**: a plugin syncs a sports club's teams from the Conventus API by WP-Cron, a button or WP-CLI, aborts on bad data and keeps the last good copy.
+- **Coding agents under my rules**: Claude Code and Codex build and maintain the sites through each site's WordPress MCP, with a developer agent, an SEO agent, a build method and a check that each site plugin matches the starter, all of my own design.
 
 ### Web and tools
 
