@@ -1,0 +1,72 @@
+# Henrik Ginnerup
+
+Software developer in Aalborg, Denmark, with an MSc in Computer Science from Aalborg University, specialised in Modelling and Verification.
+Before university I trained as a web-integrator with a focus on ASP.NET MVC, and before that I taught myself to program by writing Lua scripts for Garry's Mod, which I sold on commission.
+Today I build WordPress sites and plugins for clients through Podi, among them a PHP plugin with PHPUnit tests that sends event emails and invitations and handles replies over IMAP.
+
+My primary strength is object-oriented programming, especially C#, Java and TypeScript, and I also work in C, C++, Python, Lua, SQL, HTML and CSS.
+I enjoy a mental puzzle and have a drive to understand how things work, from a compiler plugged into a closed-source tool to the interrupts on a fan's signal pin.
+
+## What the work below shows
+
+- **I can work inside a large codebase I did not write.**
+  My MSc thesis added a translation from Coloured Petri Nets to PDDL planning problems to TAPAAL, an existing Java model checker; I defined the formalism, the translation and wrote all of the implementation.
+- **I can reverse-engineer and extend closed software.**
+  In UCEL, a group project, I built and injected a plugin that edits our new language directly inside the closed-source model checker UPPAAL, and got breakpoints in our compiler working inside it through Gradle.
+- **I build hardware that does a real job.**
+  ESP32 and Arduino projects with interrupts, PWM and network protocols, from a calendar-driven aquarium controller to a 15×15 LED display.
+- **I use AI coding agents with control kept where it belongs.**
+  I built my own board for running Claude Code and Codex on many projects, where agents do the routine and I keep the decisions and the review.
+- **I explain things to others.**
+  Teaching assistant at Aalborg University five times, in Imperative Programming (C), Internet and Web Programming, and Object-Oriented Programming.
+
+## Selected work
+
+### Formal methods and languages
+
+- [**tapaal-gui**](https://github.com/HGinnerup/tapaal-gui): my MSc thesis work (2024, team of two) inside the TAPAAL model checker.
+  It translates Coloured Petri Nets into lifted, numerical planning problems in PDDL, callable from the command line.
+  Java, Gradle.
+- [**UCEL**](https://github.com/HGinnerup/UCEL): an object-oriented language built into the model checker UPPAAL (2022, group project of six).
+  I was the main contributor to the plugin that edits the language inside UPPAAL without access to its source, and took part in the language design and the compiler.
+  Java, Gradle, ANTLR4.
+- **Translating lifted planning to Petri nets** (2023, team of two): a formal translation from planning problems to Coloured Petri Nets with set-based semantics.
+  I wrote most of the implementation in Python, and a Python tool that generates the Bash scripts to run the benchmarks on the university's SLURM cluster and analyse their logs.
+- **JanC** (2021, group project): a superset of C++ for Arduino whose task scopes make concurrent code easier for beginners, compiled to ordinary C++ with FreeRTOS.
+  C#, ANTLR4, C++.
+
+### Embedded and hardware
+
+- [**AquariumIcal**](https://github.com/HGinnerup/AquariumIcal): an ESP32 that downloads a Google calendar and switches relays, LED colours and a feeding motor when timed events begin or end.
+  C++, ESP32, WS2812B.
+  [**IcalPythonExecution**](https://github.com/HGinnerup/IcalPythonExecution) is the earlier Python prototype of the same idea.
+- [**LedMatrix**](https://github.com/HGinnerup/LedMatrix): a 15×15 LED display on an ESP32 fed over TCP by a C# server that mirrors a screen or plays GIFs.
+  To keep GIFs at a natural frame rate, each update sends only the pixels that changed.
+- [**LaptopCoolingBox**](https://github.com/HGinnerup/LaptopCoolingBox): an Arduino Nano laptop stand that drives fans by PWM, measures their RPM with interrupts, shows the speed on an LED strip, and reads six debounced buttons that set brightness, light mode, fan speed and the height of a sit-stand desk.
+- [**RpiCec**](https://github.com/HGinnerup/RpiCec): a Python script that lets a Raspberry Pi react to the TV remote over HDMI-CEC.
+
+### Web and tools
+
+- [**VideoLink**](https://github.com/HGinnerup/VideoLink): a Node.js and TypeScript server and client that keep several viewers' video playback in sync over WebSockets.
+- [**P2**](https://github.com/HGinnerup/P2): multi-agent pathfinding for autonomous pallet lifters in transit warehouses (2020, group project of seven), in TypeScript.
+- [**OverleafHistory**](https://github.com/HGinnerup/OverleafHistory): a TypeScript userscript that adds back and forward navigation between the files you open in Overleaf.
+- [**TotpAutofill**](https://github.com/HGinnerup/TotpAutofill): a userscript that generates and fills in TOTP codes, with a README that is honest about how it weakens two-factor authentication.
+- [**geogebra-svg**](https://github.com/HGinnerup/geogebra-svg): turns an SVG's lines and Bézier curves into a GeoGebra script, with the curves computed by nested linear interpolation.
+
+### AI coding agents
+
+- [**How I work with AI coding agents**](https://github.com/HGinnerup/HGinnerup/blob/main/working-with-ai-agents.md): agent-board, my own project board where Claude Code and Codex agents and I work the same cards, with per-project rules for what an agent may do alone.
+  Node.js service and CLI, React and TypeScript web UI; its code is private, so the page shows it at work.
+
+## Education
+
+- **MSc, Computer Science**, Aalborg University, 2022–2024, specialised in Modelling and Verification.
+- **BSc, Computer Science**, Aalborg University, 2019–2022.
+- **Web-Integrator** with a focus on ASP.NET MVC, Tech College Aalborg, 2015–2016.
+
+Every semester at Aalborg University is a project in a team of about six, so I am used to splitting a problem, agreeing on requirements and sharing a codebase through Git and a kanban board.
+My last two projects, the thesis among them, were in teams of two.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/hginnerup/)
