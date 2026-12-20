@@ -76,6 +76,13 @@ Free, GPL-licensed plugins for sites built with Oxygen Builder and Advanced Cust
 
 PHP, GitHub Actions, Bash, WP-CLI.
 
+### Docker and self-hosting
+
+- [**home-server-stack**](https://github.com/HGinnerup/home-server-stack): a modular home server for a Raspberry Pi, running my own passwords, git with CI, photos, file sync, VPN egress and backups.
+  Each service is its own Docker Compose module with no shared Docker network; modules reach each other over a private Tailscale network, and the only public entry is one proxy behind its own VPN tunnel.
+  A Bash CLI installs, starts, updates and publishes the modules and sets up the Tailscale policy through its API; private modules plug in from their own repositories as extensions, with automated checks for the module loading.
+  Docker Compose, Bash, Tailscale, WireGuard, restic.
+
 ### Web and tools
 
 - [**VideoLink**](https://github.com/HGinnerup/VideoLink): a Node.js and TypeScript server and client that keep several viewers' video playback in sync over WebSockets.
