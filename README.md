@@ -15,6 +15,8 @@ I enjoy a mental puzzle and have a drive to understand how things work, from a c
   In UCEL, a group project, I built and injected a plugin that edits our new language directly inside the closed-source model checker UPPAAL, and got breakpoints in our compiler working inside it through Gradle.
 - **I build hardware that does a real job.**
   ESP32 and Arduino projects with interrupts, PWM and network protocols, from a calendar-driven aquarium controller to a 15×15 LED display.
+- **I automate testing and releases.**
+  My public WordPress plugins test themselves on each new WordPress release, across PHP versions and the plugins they work with, record the result, and reach WordPress.org only through a release I approve.
 - **I use AI coding agents with control kept where it belongs.**
   I built my own board for running Claude Code and Codex on many projects, where agents do the routine and I keep the decisions and the review.
 - **I explain things to others.**
@@ -57,6 +59,21 @@ That way one developer delivers the sites, their plugins and their integrations,
   Editors build pages from flexible sections in wp-admin without touching the page builder.
 - **Club-system integration**: a plugin syncs a sports club's teams from the Conventus API by WP-Cron, a button or WP-CLI, aborts on bad data and keeps the last good copy.
 - **Coding agents under my rules**: Claude Code and Codex build and maintain the sites through each site's WordPress MCP, with a developer agent, an SEO agent, a build method and a check that each site plugin matches the starter, all of my own design.
+
+### Open-source WordPress plugins and their CI/CD
+
+Free, GPL-licensed plugins for sites built with Oxygen Builder and Advanced Custom Fields, in my organisation [hginnerup-wordpress](https://github.com/hginnerup-wordpress).
+
+- [**Dynamic Elements for Oxygen**](https://github.com/hginnerup-wordpress/dynamic-elements-for-oxygen): Oxygen Builder elements for ACF Flexible Content, ACF Link fields and WordPress menus, for Oxygen 6 and 4; [on WordPress.org](https://wordpress.org/plugins/dynamic-elements-for-oxygen/).
+- [**Page Link References for ACF**](https://github.com/hginnerup-wordpress/page-link-references-for-acf): ACF Link fields and menu items stored as references to the page, so links follow it when its address changes.
+- [**Viewport Fit Cover**](https://github.com/hginnerup-wordpress/viewport-fit-cover): adds `viewport-fit=cover` to a theme's hardcoded viewport tag, for iPhones in landscape.
+- [**A shared compatibility workflow**](https://github.com/hginnerup-wordpress/.github) in GitHub Actions that every plugin calls, pinned to a commit.
+  Each week it checks WordPress.org for a newer WordPress; if there is one, it runs WordPress's Plugin Check and tests the plugin on a fresh WordPress for each PHP version and each combination of plugins it supports, failing on any PHP warning from the plugin.
+  On a pass it commits the raised "Tested up to" itself, and on a failure it opens an issue.
+  Licensed plugins for the tests come from a private repository and are deleted after each job.
+- **Release deploy**: publishing a GitHub release checks that the tag and the plugin's version numbers match, then deploys to WordPress.org after my approval.
+
+PHP, GitHub Actions, Bash, WP-CLI.
 
 ### Web and tools
 
